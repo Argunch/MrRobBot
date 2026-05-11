@@ -6,7 +6,7 @@
 **MrRobBot** is an internal Telegram bot that helps administrators and teachers manage a robotics club.  
 It eliminates spreadsheets and manual tracking of students, payments, attendance, and lesson balances.
 
-> Built with **Python** + `python-telegram-bot` + **SQLite**  
+> Built with **Python** + **SQLite**  
 > Designed for **real-world use** – currently managing **70+ active students** in a private club.
 
 ## ✨ Features
